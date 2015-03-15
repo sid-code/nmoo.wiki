@@ -17,5 +17,22 @@ Because lists are a data type and lists are also code, code is data.
 
 Scripts can call builtins: `(builtin-name arg1 arg2 ...)` (there's a list of builtins somewhere around here)
 
+Symbols are either builtin names or aliases for data. Here's an example of a builtin and a "bound" symbol:
 
+```
+(slet (x 3) (echo x))
+```
+
+will send `3` to whoever evaluated the code. It should be pretty obvious what `slet` does. Just for clarity, it stands for "single let", because there is a `let` builtin that binds multiple symbols in one shot.
+
+The following will not work:
+```
+(do (slet (x 3) (echo x)) (echo x))
+```
+
+(`do` just evaluates its arguments and returns the results in a list)
+
+Symbol binding is local, so we'll get an `E_UNBOUND` error.
+
+Symbol resolution is done by the evaluator and argument evaluation is done by the builtins. Therefore, if code is never reached, then it is never evaluated, or checked for any kind of semantic errors.
  
