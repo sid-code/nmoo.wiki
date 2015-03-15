@@ -6,7 +6,7 @@ An atom is defined as the following:
   * `'symbol-name` (apostrophe is optional!)
   * `#345` (the number is an object ID)
   * `E_ERRORNAME` (not implemented yet)
-  * `nil`
+  * `nil` (actually a symbol, but is bound to the nil value)
 
 A list is defined as the following:
   * `(` atom atom ... atom `)`
