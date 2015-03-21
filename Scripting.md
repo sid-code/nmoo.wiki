@@ -1,4 +1,4 @@
-The scripting language is exceedingly simple. It's like a dumbed-down lisp, because it lacks many of the extra syntactic constructs such as quoting
+The scripting language is exceedingly simple. It looks like a dumbed-down lisp, because it lacks many of the extra syntactic constructs such as quoting
 
 An atom is defined as the following:
   * `123`, `1e9`, `1.456` etc. (numbers)
@@ -23,7 +23,7 @@ Symbols are either builtin names or aliases for data. Here's an example of a bui
 (slet (x 3) (echo x))
 ```
 
-will send `3` to whoever evaluated the code. It should be obvious what `slet` does. It stands for "single let", because there is a `let` builtin that binds multiple symbols in one shot.
+will send `3` to whoever evaluated the code. `slet` stands for "single let" and it binds one symbol while the following code is evaluated (there is a `let` builtin that binds multiple symbols in one shot.)
 
 The following will not work:
 ```
