@@ -23,7 +23,7 @@ Symbols are either builtin names or aliases for data. Here's an example of a bui
 (slet (x 3) (echo x))
 ```
 
-will send `3` to whoever evaluated the code. It should be pretty obvious what `slet` does. Just for clarity, it stands for "single let", because there is a `let` builtin that binds multiple symbols in one shot.
+will send `3` to whoever evaluated the code. It should be obvious what `slet` does. It stands for "single let", because there is a `let` builtin that binds multiple symbols in one shot.
 
 The following will not work:
 ```
