@@ -7,8 +7,8 @@ builtin that could look like `(after 3000 (echo "It has been 3 seconds"))`.
 I have had an idea to allow code to execute in parallel - invent an iterative rather
 than recursive strategy for evaluating code. For example, the code `(echo (* 1 1) (* 2 (+ 1 2)))`
 is evaluated by recursively calling the `eval` proc on the two arguments to `echo`, then
-calling the `echo` builtin. Perhaps the `eval` proc can be re-implemented by calling a
-new proc, say `evalIterate` that performs one step of the evaluation repeatedly, until there
+calling the `echo` builtin. Perhaps the `eval` proc can be re-implemented by repeatedly calling a
+new proc, say `evalIterate` that performs one step of the evaluation, until there
 is nothing more to evaluate. The drawback I can see with this is a slowdown caused by the
 time it would take `evalIterate` to find what needs to be evaled (it would have to traverse
 the S-exp every call, and there could be many calls). Perhaps there is a way to store the
