@@ -1,4 +1,4 @@
-I like to say this project is based on LambdaMOO, and while there are many superficial similarities, the ways most things are implemented are much different.
+I like to say this project is based on LambdaMOO, and while there are many superficial similarities, the ways in which most things are implemented are much different.
 
 ### Objects
 * There are no negative indices for objects.
