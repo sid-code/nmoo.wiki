@@ -15,8 +15,7 @@ I like to say this project is based on LambdaMOO, and while there are many super
   * All code is data. Theoretically, "compiled" verb code could be stored in
     a property but that would be silly.
   * No VM, only (sort of) graph reduction
-    * This severely limits concurrence, but I will implement a reactor-based
-      evaluator so you can schedule asynchronous tasks.
+    * [[Tasks]]
 * Builtins are named differently and some aren't there. The scripting page will 
   have more on this.
 
