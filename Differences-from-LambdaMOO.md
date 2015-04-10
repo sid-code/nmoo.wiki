@@ -12,10 +12,8 @@ I like to say this project is based on LambdaMOO, and while there are many super
 * Completely different architecture and langauge
   * Syntax is S-expressions, not Lua-based
     * The scripting language is NOT a dialect of lisp, however
-  * All code is data. Theoretically, "compiled" verb code could be stored in
+  * All code is data. Theoretically, parsed verb code could be stored in
     a property but that would be silly.
-  * No VM, only (sort of) graph reduction
-    * [[Tasks]]
 * Builtins are named differently and some aren't there. The scripting page will 
   have more on this.
 
