@@ -39,6 +39,6 @@ Symbol resolution is done by the evaluator and argument evaluation is done by th
 Here are some shortcuts (with pitfalls):
 
   * `(obj:verb-name arg1 arg2 ...)` => `(verbcall obj "verb-name" (arg1 arg2 ...))`
-  * obj.prop-name => `(getprop obj "prop-name")`
+  * `obj.prop-name` => `(getprop obj "prop-name")`
 
 `obj`, `verb-name`, and `prop-name` in all of these cannot be expressions, they must be simple symbols. For example, the following will NOT work: `(parent obj).name` or `(obj:(cat "verb-" "name"))`.
