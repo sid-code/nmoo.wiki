@@ -5,7 +5,7 @@ An atom is defined as the following:
   * `"some characters"` (\" and \\\\ are the only currently valid escapes)
   * `'symbol-name` (apostrophe is optional!)
   * `#345` (the number is an object ID)
-  * `E_ERRORNAME` (not implemented yet)
+  * `E_ERRORNAME`
   * `nil` (actually a symbol, but is bound to the nil value)
 
 A list is defined as the following:
