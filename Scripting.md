@@ -41,4 +41,8 @@ Here are some shortcuts (with pitfalls):
   * `(obj:verb-name arg1 arg2 ...)` => `(verbcall obj "verb-name" (arg1 arg2 ...))`
   * `obj.prop-name` => `(getprop obj "prop-name")`
 
-`obj`, `verb-name`, and `prop-name` in all of these cannot be expressions, they must be simple symbols. For example, the following will NOT work: `(parent obj).name` or `(obj:(cat "verb-" "name"))`.
+`obj`, `verb-name`, and `prop-name` in all of these cannot be expressions, they must be simple symbols. For example, the following will NOT work: 
+
+  * `(parent obj).name` 
+  * `(obj:(cat "verb-" "name"))`
+  * `(obj.prop:verb argument)`
