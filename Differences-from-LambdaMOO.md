@@ -2,16 +2,10 @@ I like to say this project is based on LambdaMOO, and while there are many super
 
 ### Objects
 * There are no negative indices for objects.
-* There are no object "classes", like `$room` or whatever. These can be easily 
-  implemented by creating a global symbol table that's used as the base of every
-  verb call and modifying the `query` proc to allow it as well. Symbols in this
-  table such as `$room` will point to the generic room object. However, doing so
-  is not much of a priority right now.
 
 ### Scripting
 * Completely different architecture and langauge
-  * Syntax is S-expressions, not Lua-based
-    * The scripting language is not really a dialect of lisp, however
+  * Syntax is S-expressions, not Lua-based, see the scripting page for more info.
   * All code is data. Theoretically, parsed verb code could be stored in
     a property but that would be silly.
 * Builtins are named differently and some aren't there. The scripting page will 
