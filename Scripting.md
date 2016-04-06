@@ -1,4 +1,4 @@
-The scripting language is exceedingly simple. It's like lisp but not really (no concept of linked lists). It's just a semi-functional S-exp language that borrows a lot of concepts from lisps. This guide is meant for non-lispers (in fact, I would consider myself one) so if you've already programmed in lisps, it's going to be a boring read.
+The scripting language is designed to be simple. It's like lisp but not really (no concept of linked lists). It's just a semi-functional S-exp language that borrows a lot of concepts from lisps. This guide is meant for non-lispers (in fact, I would consider myself one) so if you've already programmed in lisps, it's going to be a boring read.
 
 An atom is defined as the following:
   * `123`, `1e9`, `1.456` etc. (numbers - note that these are bound by the rules of [`parseInt`](http://nim-lang.org/strutils.html#parseInt,string) and [`parseFloat`](http://nim-lang.org/strutils.html#parseFloat,string))
