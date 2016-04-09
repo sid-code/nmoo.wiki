@@ -10,6 +10,7 @@ I like to say this project is based on LambdaMOO, and while there are many super
     a property but that would be silly.
 * Builtins are named differently and some aren't there. The scripting page will 
   have more on this.
+  * Moreover, the whole naming convention is different. Use `lisp-names`, not `c_names`.
 
 ### Setting the `owner` property on objects.
 
