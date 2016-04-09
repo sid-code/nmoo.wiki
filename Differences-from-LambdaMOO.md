@@ -11,27 +11,6 @@ I like to say this project is based on LambdaMOO, and while there are many super
 * Builtins are named differently and some aren't there. The scripting page will 
   have more on this.
 
-### Object built-in properties
-* "built-in property" in the context of nmoo means "property that is hardcoded." Here is the definition of the `MObject` datatype:
+### Setting the `owner` property on objects.
 
-  ```nim
-  MObject* = ref object
-    id: ObjID
-    world*: World
-    isPlayer*: bool
-    owner*: MObject
-  
-    props*: seq[MProperty]
-    verbs*: seq[MVerb]
-  
-    parent*: MObject
-    children*: seq[MObject]
-  
-    level*: int
-    pubWrite*: bool
-    pubRead*: bool
-    fertile*: bool
-    # (unimportant things)
-  ```
-
-  Anything not defined here is a stored in the `props` field of the object.
+This is quite a minor change, but an important one. The `owner` property on objects can be set, but it has a side effect. See [this commit](https://github.com/sid-code/nmoo/commit/425c5c8f0e40782b200a332baa7165b6f8bc4e70) for more information.
