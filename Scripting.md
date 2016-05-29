@@ -22,7 +22,7 @@ side-effect operations and _compiler specials_ are special forms that are transf
 compiler. These are usually control-flow constructs such as `let`, `try`, `if`, among many others.
 These are documented along with builtins as they are almost exactly the same. The only difference
 is that a compiler special can NOT be called using the `call` builtin because the compiler needs
-to know what's being called at compile-time.
+to know what's being called at compile-time. You can generate documentation for builtins and compiler specials alike by running `nake docs` in the project root directory.
 
 The data types are pretty straightforward with some exceptions. Symbols are identifiers that may
 or may not be bound to a value. Here, "bound" means "interchangable with". For example, if a symbol
@@ -44,8 +44,7 @@ Binding symbols is achieved through the compiler special `let`. Here is how:
 ```
 
 `let` takes 2 arguments. The first is a list of `(symbol value)` pairs which binds each `symbol`
-to `value` _but only while executing the second argument_. More examples of `let` can be found on the
-builtin page.
+to `value` _but only while executing the second argument_.
 
 There is one more data type, but it is a sneaky one. It's called a `lambda` or anonymous function but 
 it masquerades a list. Information on `lambda` can be found on the builtin page and information about
