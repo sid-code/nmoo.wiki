@@ -14,4 +14,4 @@ I like to say this project is based on LambdaMOO, and while there are many super
 
 ### Setting the `owner` property on objects.
 
-This is quite a minor change, but an important one. The `owner` property on objects can be set, but it has a side effect. See [this commit](https://github.com/sid-code/nmoo/commit/425c5c8f0e40782b200a332baa7165b6f8bc4e70) for more information.
+This is a minor but important. The `owner` property on objects can be set, but it has a side effect. See [this commit](https://github.com/sid-code/nmoo/commit/425c5c8f0e40782b200a332baa7165b6f8bc4e70) for more information.
